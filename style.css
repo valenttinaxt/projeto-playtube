@@ -82,7 +82,7 @@ main {
 
 footer {
     grid-area: footer;
-    background-color: #f7f580;
+    background-color: #fffed8;
     color: white;
     text-align: center;
     padding: 15px;
