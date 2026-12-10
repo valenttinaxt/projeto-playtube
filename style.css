@@ -10,8 +10,8 @@ body {
     color: #333;
 
     display: grid;
-    grid-template-columns: 100px 1fr;
-    grid-template-rows: 60px 1fr 40px;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 80px 1fr 50px;
 
     grid-template-areas:
         "header header"
@@ -24,7 +24,7 @@ body {
 
 header {
     grid-area: header;
-    background-color: #ecec77;
+    background-color: #e1fba2;
     color: white;
     padding: 15px;
 
@@ -82,8 +82,8 @@ main {
 
 footer {
     grid-area: footer;
-    background-color: #fffed8;
-    color: white;
+    background-color: #e1fba2;
+    color: rgb(3, 3, 3);
     text-align: center;
     padding: 15px;
 }
