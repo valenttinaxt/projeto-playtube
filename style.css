@@ -82,8 +82,11 @@ main {
 
 .imagem iframe {
      width: 100%;
-     height: 100%;
+     height: auto;
+     aspect-ratio: 16/9;
      border: none;
+     display: block;
+
 }
 
 footer {
