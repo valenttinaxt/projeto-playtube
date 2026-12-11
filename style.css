@@ -80,6 +80,12 @@ main {
     align-items: center;
 }
 
+.imagem iframe {
+     width: 100%;
+     height: 100%;
+     border: none;
+}
+
 footer {
     grid-area: footer;
     background-color: #e1fba2;
